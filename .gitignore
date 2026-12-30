@@ -1,0 +1,2 @@
+# 构建中间产物（未混淆拼装版），由 build-patriot-loader.mjs 生成
+loader-patriot.luau
